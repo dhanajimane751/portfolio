@@ -1,0 +1,117 @@
+export const featuredProjects = [
+  {
+    id: "mock-interview-platform",
+    title: "Mock Interview Platform",
+    category: "Full Stack Web Application",
+    description:
+      "An interactive interview platform designed to provide users with a practical interview environment for practicing technical questions.",
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+    features: [
+      "User Authentication & Google OAuth",
+      "Email Verification & Password Reset",
+      "AI-Powered Technical Interview",
+      "Face Detection & AI Proctoring",
+      "Real-Time Violation Flags",
+      "AI Evaluation & Detailed Interview Report",
+    ],
+    liveUrl: "https://ai-interview-platform-dm.vercel.app",
+    githubUrl: "https://github.com/dhanajimane751/ai-interview-platform",
+    image: "/ai-interview-platform.png",
+    isFeatured: true,
+    previewHost: "ai-interview-platform-dm.vercel.app",
+    accentColor: "from-cyan-500/20 via-indigo-500/20 to-purple-500/20",
+  },
+  {
+    id: "url-shortener",
+    title: "URL Shortener",
+    category: "Full Stack Web Application",
+    description:
+      "A full-stack URL shortening application that converts long URLs into short, shareable links with instant redirection.",
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    features: [
+      "Long URL to Short URL Conversion",
+      "Unique Short Links",
+      "Fast URL Redirection",
+      "REST API Integration",
+      "MongoDB Data Persistence",
+      "Responsive Web Interface",
+    ],
+    liveUrl: "https://dm-url.vercel.app/",
+    githubUrl: "https://github.com/dhanajimane751/urlshortner",
+    image: "/urlshortner.png",
+    isFeatured: true,
+    previewHost: "dm-url.vercel.app",
+    accentColor: "from-emerald-500/20 via-teal-500/20 to-cyan-500/20",
+  },
+];
+
+export const moreProjects = [
+  {
+    id: "passkeeper",
+    title: "PassKeeper",
+    category: "Password Manager",
+    description:
+      "A frontend password manager that allows users to store and manage their credentials locally in the browser.",
+    technologies: ["React.js", "JavaScript", "HTML", "CSS", "localStorage"],
+    features: [
+      "Local Password Storage",
+      "Add & Manage Credentials",
+      "Edit Saved Passwords",
+      "Delete Credentials",
+      "Browser localStorage Persistence",
+      "Password Management Interface",
+    ],
+    liveUrl: "https://passkeeper-dm.vercel.app/",
+    githubUrl: "https://github.com/dhanajimane751/Passkeeper",
+    image: "/passkeeper.png",
+    isFeatured: false,
+    previewHost: "passkeeper-dm.vercel.app",
+    accentColor: "from-amber-500/20 via-orange-500/20 to-yellow-500/20",
+  },
+  {
+    id: "todo-app",
+    title: "Todo App",
+    category: "React Application",
+    description:
+      "A React-based todo application for managing daily tasks and productivity.",
+    technologies: ["React.js", "JavaScript", "CSS"],
+    features: [
+      "Add Tasks",
+      "Edit Tasks",
+      "Delete Tasks",
+      "Mark Tasks Complete",
+      "React-Based State Management",
+      "Responsive Interface",
+    ],
+    liveUrl: "https://todo-dhanaji.vercel.app/",
+    githubUrl: "https://github.com/dhanajimane751/todo",
+    image: "/todo.png",
+    isFeatured: false,
+    previewHost: "todo-dhanaji.vercel.app",
+    accentColor: "from-blue-500/20 via-indigo-500/20 to-sky-500/20",
+  },
+  {
+    id: "spotify-clone",
+    title: "Spotify Clone",
+    category: "Frontend Project",
+    description:
+      "A Spotify-inspired frontend project built to practice web development fundamentals.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    features: [
+      "Spotify-Inspired UI",
+      "Music Library Interface",
+      "Play/Pause Controls",
+      "Song Selection",
+      "Music Progress Controls",
+      "Responsive Web Design",
+    ],
+    liveUrl: "YOUR_SPOTIFY_CLONE_LIVE_URL",
+    githubUrl: "https://github.com/dhanajimane751/spotify",
+    image: "/spotifyclone.png",
+    isFeatured: false,
+    previewHost: "spotify-clone.local",
+    accentColor: "from-emerald-500/20 via-green-500/20 to-lime-500/20",
+  },
+];
+
+export const projects = [...featuredProjects, ...moreProjects];
