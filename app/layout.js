@@ -16,6 +16,11 @@ export const metadata = {
     "Portfolio",
   ],
   authors: [{ name: "Dhanaji" }],
+  icons: {
+    icon: "/portfolio.png",
+    shortcut: "/portfolio.png",
+    apple: "/portfolio.png",
+  },
   openGraph: {
     title: "Dhanaji | Full-Stack Web Developer",
     description:
