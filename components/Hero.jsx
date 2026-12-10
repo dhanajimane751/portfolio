@@ -130,15 +130,15 @@ export default function Hero() {
               </a>
 
               <a
-                href={socialLinks.resume}
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Resume"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-xs font-medium text-slate-300 hover:text-white hover:border-slate-700 hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-cyan-500"
-              >
-                <FileText className="w-4 h-4 text-cyan-400" />
-                Resume
-              </a>
+  href="/resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  title="Resume"
+  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-xs font-medium text-slate-300 hover:text-white hover:border-slate-700 hover:bg-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-cyan-500"
+>
+  <FileText className="w-4 h-4 text-cyan-400" />
+  Resume
+</a>
             </div>
 
           </motion.div>
